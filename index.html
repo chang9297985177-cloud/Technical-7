@@ -1,0 +1,78 @@
+<!DOCTYPE html> <html lang="en"> <head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>My Responsive Student Page</title>
+<style>
+*{
+box-sizing: border-box;
+} body {
+margin: 0;
+font-family: Arial, sans-serif; line-height: 1.6;
+} header {
+background: #1a73e8; color: white; text-align: center; padding: 20px;
+} nav {
+background: #0d47a1; display: flex; justify-content: center; gap: 20px;
+padding: 12px; }
+nava{
+color: white; text-decoration: none; font-weight: bold;
+}
+nav a:hover {
+text-decoration: underline;
+} main {
+display: flex; gap: 20px; padding: 20px;
+} section {
+flex: 2; }
+aside {
+flex: 1;
+background: #f4f4f4; padding: 15px; border-radius: 5px;
+} img {
+max-width: 100%; height: auto; display: block; margin-top: 10px;
+} footer {
+background: #333; color: white; text-align: center; padding: 15px; margin-top: 20px;
+}
+@media (max-width: 900px) {
+main {
+flex-direction: column;
+} }
+@media (max-width: 480px) { header {
+font-size: 18px;
+
+padding: 15px; }
+nav{
+flex-direction: column; align-items: center;
+} main {
+flex-direction: column;
+padding: 10px; }
+section, aside {
+padding: 10px; }
+footer { font-size: 14px;
+} }
+</style> </head> <body>
+<header>
+<h1>Responsive Student Page</h1>
+</header> <nav>
+<a href="#">Home</a> <a href="#">About</a> <a href="#">Contact</a>
+</nav> <main>
+<section>
+<h2>Main Content</h2> <p>
+Hello My name Anssony Romeo Chang. I am a student at FEU TECH with course BSIT mobile web development and programming. This webpage
+demonstrates how a website can adapt to desktop, tablet,
+
+and mobile devices.(Responsive)
+</p>
+<p>
+My hobbies include reading books, playing basketball, and exploring new ideas. I am currently learning HTML and CSS to create responsive websites.
+</p> <p>
+By the way, this is me when i was in 11th grade with my friend after a long jogging on a whim.
+<img src="https://i.ibb.co/5g9T0TmT/484123430-628211309977766-2432231174882736491-n.jpg" alt="My Photo">
+</section> <aside>
+<h3>Sidebar</h3> <h3>Quick Facts</h3>
+<ul>
+<li>Student</li>
+<li>Learning HTML & CSS</li>
+<li>Basketball Fan</li>
+<li>Enjoys Reading Books</li>
+<li>Enjoys going out with friends and travel<il>
+</ul> </aside>
+</main> <footer>
+© 2026 My Student Responsive Web </footer>
+</body> </html>
